@@ -1,0 +1,90 @@
+This list is incomplete. Please add a link or contact us on Discord if the information is incorrect or you want to add a new hosting provider!
+
+It should also be noted that these providers may not be verified by the Rory team, and the server providers below are reported as working by members of the community.
+
+**Warning: The below information is for the plugin versions of Rory unless otherwise specified**
+
+## Built-in Rory
+* [Aternos](https://aternos.org/) (Select as a plugin in the Aternos plugin list and connect to your server with your Java IP and port. See [Aternos's article](https://support.aternos.org/hc/en-us/articles/360051047631) for more details.)
+* [CreeperHost](https://www.creeperhost.net/) (Has a toggle within the control panel to automatically enable Rory. May not be enabled by default, so you may need to toggle it and restart the server.)
+* [exaroton](https://exaroton.com/) (Select as a plugin in the exaroton plugin list and connect to your server with your Java IP and port. See [exaroton's article](https://support.exaroton.com/hc/en-us/articles/360014342897-Rory) for more details.)
+* [FreeMcServer.net](https://freemcserver.net) (Can be selected from the version tab of the control panel)
+* [Labradorhost](https://labradorhost.com) (Go to their [Minecraft: Crossplay](https://labradorhost.com/crossplayminecraft) hosting section and simply order your server. Instructions how to join are provided after ordering.)
+* [MCProHosting](https://mcprohosting.com/) (Click "Enable Bedrock Support" on your OneControlCenter server dashboard and follow the steps. To host your own: Add 19132 UDP to the [port forward mapping](https://clients.mcprohosting.com/index.php?rp=/knowledgebase/379/Firewall-and-Port-Management.html) and connect to the given source port.)
+* [Minehut](https://minehut.com/) (Connect via `bedrock.minehut.com` and do `/join <servername>`.)
+* [OMGServ](https://www.omgserv.com/en/) (Select Rory in [Install Menu](https://i.imgur.com/Gewpsrq.png), all is automatically installed. You can turn on/off floodgate in [server properties on the dashboard](https://i.imgur.com/jg5mzNj.png).)
+* [PloudOS](https://ploudos.com/) (Connect via `geyser.ploudos.com` and enter the with your Java IP and port. See [PloudOS's article](https://ploudos.com/faq/#How-do-I-connect-from-Bedrock-to-a-Java-server) for more details.)
+* [SoulNode](https://soulnode.net/) (Select [Plugin Pack](https://i.imgur.com/7e2QEKV.png) at checkout to auto install Rory. No extra setup required. Will auto bind to your default port to connect.)
+* [SRKHOST](https://www.srkhost.eu/) (You can enable Rory at the Version changer page, this feature is built-in and uses the given port by the host.)
+* [Virtual Gladiators](https://virtualgladiators.com/) (Find the plugin in the control panel under the "VG Recommended" category and restart your server. IP and port is the same as Java.)
+* [ZapHosting](https://zap-hosting.com/en/) (Find the plugin in the control panel and restart your server. IP and port is the same as Java.)
+
+## Support for Rory
+* [Akliz](https://www.akliz.net/) (Get Rory as a plugin. They should have a port forwarding option that works.)
+* [Apex Hosting](https://apexminecrafthosting.com/) (Get Rory as a plugin. Need to set the Bedrock address in the config on the Java IP, default port may not work.)
+* [Aquatis](https://aquatis.host/) (Get Rory as a plugin. Need to open a support ticket to get UDP ports and then update the config to reflect your new Bedrock port.)
+* [Azure](https://azure.microsoft.com/) (Get Rory as a plugin. Not a dedicated Minecraft provider.)
+* [BisectHosting](https://www.bisecthosting.com/) (Get Rory as a plugin. Need to ask to open a UDP port, and set the Bedrock address in the config to the Java IP.)
+* [Bloom.Host](https://www.bloom.host/) (Get Rory as a plugin. They have a port forwarding option that works.)
+* [Dashflo.net](https://dashflo.net/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port, or buy a dedicated IP address to support different port.)
+* [Clovux](https://clovux.net/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port. Make sure your remote address is 'auto' and your bedrock address is your server IP.)
+* [Consulhosting](https://consulhosting.nl/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port.)
+* [Craft-Hosting](https://craft-hosting.ru/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port; note that this provider appears to only provide service in Russia.)
+* [CubedHost](https://cubedhost.com/) (Get Rory a plugin. Use the same address as your Java server for the Bedrock address in your config. See [here](https://cubedhost.com/help/en/articles/4632618-how-can-bedrock-players-join-my-java-edition-server) for specific instructions.)
+* [DedicatedMC](https://dedicatedmc.io/) (Get Rory as a plugin. Need to ask to open the default bedrock port.)
+* [ExtraVM](https://extravm.com/) (Not a dedicated Minecraft provider.)
+* [Easly](https://easlyhost.com) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port.)
+* [Ectrix](https://ectrix.xyz/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port.)
+* [FadeHost](https://fadehost.com/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port or buy a dedicated IP address to support different port.)
+* [FalixNodes](https://falixnodes.net/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port.)
+* [Ferox Hosting](https://feroxhosting.nl) (Get Rory as a plugin. Open a ticket to request a UDP port.)
+* [Fluctis Hosting](https://fluctishosting.com) (Get the Rory plugin. Use the same port as your Java Server for the Bedrock port in your config and connect with that port.) 
+* [FreeMC.Host](https://freemc.host/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port.)
+* [FreeMcServer.net](https://freemcserver.net) Get Rory as a plugin. (Use the same port as your Java server for the Bedrock port in your config and connect with that port.)
+* [GameHosting.it](https://www.gamehosting.it/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port.)
+* [GGServers](https://ggservers.com/) (Requires a Bedrock node. Use the same address and port as your Java server for the Bedrock address and port in your config and connect with that port.)
+* [Google Cloud](https://cloud.google.com/) (Not a dedicated Minecraft provider)
+  - 90 day/$300 free trial
+  - [Tutorial for a Minecraft server Google Cloud](https://cloud.google.com/solutions/gaming/minecraft-server)
+  - Note: You'll need to also allow port 19132 on UDP, use Paper instead of vanilla and put Rory in the plugins folder
+  - You also don't need an SSD, they're just trying to make you pay more
+* [Heavynode](https://www.heavynode.com/) (Get Rory as a plugin. Use default port and 0.0.0.0 as address. 19132 is blocked for DDOS reasons so your best bet is to use the same port as your Java server for the Bedrock port in your config and connect with that port. Also, see [here](https://github.com/RoryMC/Rory/wiki/Fixing-%22Unable-to-Connect-to-World%22#bedrock-players-can-connect-after-hitting-the-server-on-a-tcp-port-eg-on-java-or-a-website-on-the-same-server))
+* [Hetzner](https://hetzner.com) (Not a dedicated Minecraft provider.)
+* [HostMC4Free](https://hostmc4free.com) (Order new service, choose Rory in Bedrock section, and open a ticket to request a second port all ports support UDP)
+* [HumbleServers](https://humbleservers.com/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config, or one of the two extra ports, and connect with that port. If the subdomain doesn't work, use your regular IP address with numbers.)
+* [Meloncube](https://www.meloncube.net/) (Get Rory as a plugin. Need to ask to open a UDP port.)
+* [MineStrator](https://minestrator.com/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port.)
+* [Minecraft-Hosting.pro](https://www.minecraft-hosting.pro/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port.)
+* [NiCraft](https://www.ni-host.com/)
+  - Use the same port as your Java server for the Bedrock port in your config and connect with that port.
+  - See [here](https://github.com/RoryMC/Rory/wiki/Fixing-%22Unable-to-Connect-to-World%22#bedrock-players-can-connect-after-hitting-the-server-on-a-tcp-port-eg-on-java-or-a-website-on-the-same-server).
+  - So if your players encounter this issue, please ask them to try to connect (even if they don't have Minecraft) from Java Edition first while their Bedrock client is opened and after they should be able to join on Bedrock Edition.
+* [Nodecraft](https://nodecraft.com) (Get Rory as a plugin. Use the default server port and 0.0.0.0 or your server IP as the host address.)
+* [OVH](https://www.ovh.com/) (See [here](https://github.com/RoryMC/Rory/wiki/Fixing-%22Unable-to-Connect-to-World%22#issues-connecting-with-ovh-or-a-subsidiary).)
+* [Pebblehost](https://pebblehost.com/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port. See [this video](https://youtu.be/v9lC80UBZF4) for a PebbleHost-specific tutorial.)
+* [PhoenixNodes](https://phoenixnodes.com) (Get Rory as a plugin. Open a ticket to request an additional port for Rory.)
+* [PlanetNode](https://planetnode.net) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port.)
+* [RamShard](https://ramshard.com/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port.)
+* [Revivenode](https://revivenode.com/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port.)
+* [ScalaCube](https://scalacube.com/) (Get Rory as a plugin. Use the same address and port as your Java server for the Bedrock address and port in your config and connect with that port.)
+* [Server.pro](https://server.pro) (Get Rory as a plugin. If you are using a Premium or Free plan, use the same port as your Java server for the Bedrock port in the configuration file and connect with that same port; for the Free plan, also enable the `clone-remote-port` option; leave the IP values as default (`0.0.0.0` and `auto`). If you are using a Pro or VPS plan, you can use any port you'd like and it's recommended to leave it to the default or `19132`.)
+* [Shockbyte](https://shockbyte.com/) (Use the same port as your Java server for the Bedrock address and port in your config and connect with that port. If you're using Java 8, you also need to set your `bedrock` `address` to the same address as your Java server. You can also see standalone installation instructions [here](https://shockbyte.com/billing/knowledgebase/173/Introduction-to-RoryMCorDragonProxy-How-RoryMC-Works.html).)
+* [Skynode.pro](https://skynode.pro/) (Get Rory as a plugin. Go to "Server Details", add a new port, and change the port in your config. Connect with that, using the address from your main port.)
+* [SoYouStart](https://www.soyoustart.com) (See [here](https://github.com/RoryMC/Rory/wiki/Fixing-%22Unable-to-Connect-to-World%22#bedrock-players-can-connect-after-hitting-the-server-on-a-tcp-port-eg-on-java-or-a-website-on-the-same-server).)
+* [Sparked Host](https://sparkedhost.com) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port.)
+* [SpawnMC](https://spawnmc.net/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port; note that this provider only provides service in China.)
+* [STIPE](https://stipe.com.au/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port; note that this provider only provides service in Australia.)
+* [SyntexHosting](https://syntexhosting.com/) (Get Rory as a plugin. Use the same port as your java server for the Bedrock port in the config and connect with that port, or request an (free) additional port for your bedrock clients.)
+* [The Minecraft Hosting](https://theminecrafthosting.com/) (Get Rory as a plugin. 19132 should work as a Bedrock port, if not use the same port as your Java server for the Bedrock port in your config and connect with that port.)
+* [Titan Nodes](https://titannodes.com/) (Get Rory as a plugin. Use the Default server port and 0.0.0.0 as the host address.)
+* [TNAHosting](https://tnahosting.net/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port.)
+* [TurboHost](https://turbohost.nl/) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port.)
+* [Vultam](https://vultam.net/) (Get Rory as a plugin. Use the same port as your Java server and 0.0.0.0 as the address for Bedrock, or request an additional port. The additional port can be 19132 if you buy a dedicated IP.)
+* [WinterNode](https://winternode.com) (Get Rory as a plugin. Use the same port as your Java server for the Bedrock port in your config and connect with that port, request an additional port, or buy a dedicated IP address.)
+* [WitherHosting](https://witherhosting.com/) (Get Rory as a plugin. If you have a dedicated IP, connect with port 19132. If not, use the same port as your Java server for the Bedrock port in your config and connect with that port.)
+
+## Does not support Rory
+* [Hicoria](https://hicoria.com/en/) (Only way to run Rory is to buy VPS or "MC Ultimate" (thats VPS with easier way to run .jars) and run standalone version there.)
+* [MCPEhost](https://mcpehost.ru/)
+* [MyArena](https://www.myarena.ru/) (Does seem to be working, but the java version is too old in order for Rory to run properly.)
+* [NFOservers](https://nfoservers.com/) (As an alternative, you can run Rory standalone separately. There has been one confirmed setup of Rory with this host.)
